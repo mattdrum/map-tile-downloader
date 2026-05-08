@@ -121,3 +121,7 @@ For questions, suggestions, or support, please open an issue on the GitHub repos
 - Pillow: For image processing.
 
 Special thanks to all contributors and the open-source community!
+
+## this project is now catalogued by software heritage:
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/mattdrum/map-tile-downloader/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/mattdrum/map-tile-downloader)
+[![SWH](https://archive.softwareheritage.org/badge/swh:1:dir:fd210d7420f19fa377058b0ce0b2a2b0506a9407/)](https://archive.softwareheritage.org/swh:1:dir:fd210d7420f19fa377058b0ce0b2a2b0506a9407;origin=https://github.com/mattdrum/map-tile-downloader;visit=swh:1:snp:30e54a7a0f4cfc2b46c04cb9c16f89c049da59da;anchor=swh:1:rev:405cd0e077370b631e6a157fba6035ec253c5a18)
